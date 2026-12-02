@@ -279,6 +279,7 @@
 .project-body h4 { font-size: 21px; font-weight: 700; margin: 0 0 2px; text-align: left; }
 .project-thumb.symdd { background: linear-gradient(135deg, #14405c, #149ddd); }
 .project-thumb.hexplore { background: linear-gradient(135deg, #7a2e1d, #e08b3b); }
+.project-thumb.dnd { background: linear-gradient(135deg, #4a0e1b, #b8324f); }
 
 /* ---------- Sous-catégories de cours ---------- */
 .course-category {
